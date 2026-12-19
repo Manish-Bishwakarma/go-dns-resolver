@@ -4,7 +4,7 @@ A small recursive DNS resolver in Go. It listens on a local UDP port and answers
  
 I built it while learning DNS on Linux, after setting up Apache for a domain I own. Reading about delegation only made sense once I could watch it happen in code.
 
-📝 [Project Documentation](https://github.com/Manish-Royan/devops-learning-lab/tree/main/projects/go-dns-resolver) 
+📝 [Project Documentation](https://github.com/Manish-Royan/devops-learning-lab/tree/main/projects/go-infra-projects/go-dns-resolver) 
 
 ## Demo
 
